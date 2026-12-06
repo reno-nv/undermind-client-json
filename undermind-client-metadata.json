@@ -1,5 +1,5 @@
 {
-  "client_id": "https://reno-nv.github.io/undermind-client-json/",
+  "client_id": "https://reno-nv.github.io/undermind-client-json/undermind-client-metadata.json",
   "client_name": "DeepSeek Harness",
   "redirect_uris": [
     "http://127.0.0.1:8799/callback"
